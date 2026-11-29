@@ -1,2 +1,76 @@
-# TIL
+# TIL — Today I Learned
+
 SQL, Spring Boot, 네트워크를 공부하며 이해한 내용과 문제 해결 과정을 기록합니다.
+
+## 하루 10분 기록 방법
+
+1. 오늘 공부하거나 수정한 것 중 하나를 고릅니다.
+2. [매일 기록 양식](templates/daily.md)을 복사해 `주제/YYYY-MM-DD-제목.md` 파일을 만듭니다.
+3. 배운 점, 코드나 예시, 다음에 확인할 내용을 적습니다.
+4. 개인 저장소의 기본 브랜치인 `main`에 커밋합니다.
+
+주제가 떠오르지 않으면 [첫 7일 기록 계획](plans/first-week.md)에서 고릅니다. 계획보다 실제로 공부한 내용을 우선합니다.
+
+## 학습 기록
+
+| 날짜 | 주제 | 기록 |
+| --- | --- | --- |
+| 2026-11-29 | SQL 커서와 복합 정렬 | [급여 상위 3명 조회](sql/2026-11-29-cursor.md) |
+
+## 파일 이름 예시
+
+| 주제 | 파일 이름 예시 |
+| --- | --- |
+| SQL | `sql/2026-11-30-group-by.md` |
+| 네트워크 | `network/2026-12-01-subnet.md` |
+| Spring Boot | `spring/2026-12-02-controller-service.md` |
+| 문제 해결 | `troubleshooting/2026-12-03-db-connection.md` |
+
+폴더는 해당 주제의 첫 기록을 추가할 때 만들면 됩니다.
+
+## GitHub 화면에서 바로 기록하기
+
+1. 저장소에서 **Add file → Create new file**을 누릅니다.
+2. 파일 이름에 폴더와 날짜를 함께 적습니다.
+3. 내용을 작성하고 **Commit changes**를 누릅니다.
+4. 커밋 메시지를 적고 **Commit directly to the main branch**를 선택합니다.
+
+예시 메시지: `docs: SQL GROUP BY와 HAVING 차이 정리`
+
+## 컴퓨터에서 작업할 때
+
+원하는 작업 폴더에서 저장소를 한 번 복제합니다.
+
+```powershell
+git clone https://github.com/intae-c/TIL.git
+Set-Location TIL
+```
+
+Git 작성자 이메일은 GitHub Settings → Emails에 등록된 이메일 또는 거기에 표시된 본인의 noreply 주소와 같아야 합니다.
+
+기록 파일을 저장한 뒤 실제로 변경한 파일을 지정해 올립니다.
+
+```powershell
+git pull --ff-only
+git status
+git add -- sql/2026-11-30-group-by.md
+git commit -m "docs: SQL GROUP BY와 HAVING 차이 정리"
+git push origin main
+```
+
+위 파일 이름은 예시입니다. 실제 작성한 파일 이름을 사용합니다.
+
+## 기록 원칙
+
+- 하루에 이해한 개념 하나 또는 해결한 문제 하나를 남깁니다.
+- 코드가 있다면 입력과 결과, 그렇게 동작하는 이유를 함께 적습니다.
+- 실행하지 않은 코드는 실행했다고 표시하지 않습니다.
+- 팀 프로젝트는 기존 브랜치와 리뷰 절차를 따릅니다. 이 저장소에는 필요한 학습 정리를 남깁니다.
+- 비밀번호, 토큰, 개인정보, 원본 강의자료는 올리지 않습니다.
+
+## 잔디 반영 조건
+
+GitHub에 연결된 작성자 이메일을 사용하고, 포크가 아닌 저장소의 기본 브랜치에 커밋이 반영되어야 합니다. 이 저장소의 기본 브랜치는 `main`입니다. 컴퓨터에서 한 커밋은 push까지 해야 GitHub에 올라갑니다. GitHub 화면에서 작성하고 커밋했다면 별도 push는 필요 없습니다. 반영에는 최대 24시간이 걸릴 수 있습니다.
+
+- [GitHub 기여 인정 조건](https://docs.github.com/en/account-and-profile/reference/profile-contributions-reference)
+- [기여가 표시되지 않을 때](https://docs.github.com/en/account-and-profile/how-tos/contribution-settings/troubleshooting-missing-contributions)
