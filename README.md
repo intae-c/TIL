@@ -18,6 +18,7 @@ SQL, Spring Boot, 네트워크를 공부하며 이해한 내용과 문제 해결
 | 2026-11-29 | SQL 커서와 복합 정렬 | [급여 상위 3명 조회](sql/2026-11-29-cursor.md) |
 | 2026-11-30 | SQL 커서 흐름과 종료 처리 | [OPEN·FETCH·NOT FOUND 복습](sql/2026-11-30-cursor-flow.md) |
 | 2026-12-01 | IPv4 서브넷 계산 | [/26 계산 예제와 Python 검산](network/2026-12-01-subnet.md) |
+| 2026-12-02 | TCP와 UDP 비교 | [차이 3가지와 사용 예시](network/2026-12-02-tcp-udp.md) |
 
 ## 파일 이름 예시
 
