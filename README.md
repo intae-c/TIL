@@ -19,6 +19,7 @@ SQL, Spring Boot, 네트워크를 공부하며 이해한 내용과 문제 해결
 | 2026-11-30 | SQL 커서 흐름과 종료 처리 | [OPEN·FETCH·NOT FOUND 복습](sql/2026-11-30-cursor-flow.md) |
 | 2026-12-01 | IPv4 서브넷 계산 | [/26 계산 예제와 Python 검산](network/2026-12-01-subnet.md) |
 | 2026-12-02 | TCP와 UDP 비교 | [차이 3가지와 사용 예시](network/2026-12-02-tcp-udp.md) |
+| 2026-12-03 | Spring Boot API의 계층별 역할 | [현관 이벤트 조회 흐름](spring/2026-12-03-event-api-layers.md) |
 
 ## 파일 이름 예시
 
