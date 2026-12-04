@@ -20,6 +20,7 @@ SQL, Spring Boot, 네트워크를 공부하며 이해한 내용과 문제 해결
 | 2026-12-01 | IPv4 서브넷 계산 | [/26 계산 예제와 Python 검산](network/2026-12-01-subnet.md) |
 | 2026-12-02 | TCP와 UDP 비교 | [차이 3가지와 사용 예시](network/2026-12-02-tcp-udp.md) |
 | 2026-12-03 | Spring Boot API의 계층별 역할 | [현관 이벤트 조회 흐름](spring/2026-12-03-event-api-layers.md) |
+| 2026-12-04 | Java 21 record와 응답 DTO | [현관 이벤트 응답 DTO 예제](java/2026-12-04-record-response-dto.md) |
 
 ## 파일 이름 예시
 
