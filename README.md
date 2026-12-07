@@ -22,6 +22,7 @@ SQL, Spring Boot, 네트워크를 공부하며 이해한 내용과 문제 해결
 | 2026-12-03 | Spring Boot API의 계층별 역할 | [현관 이벤트 조회 흐름](spring/2026-12-03-event-api-layers.md) |
 | 2026-12-04 | Java 21 record와 응답 DTO | [현관 이벤트 응답 DTO 예제](java/2026-12-04-record-response-dto.md) |
 | 2026-12-06 | Spring Data JPA와 트랜잭션 | [현관 이벤트 상태 변경 예제](spring/2026-12-06-jpa-transaction.md) |
+| 2026-12-07 | Spring Boot API 예외 처리 | [없는 이벤트를 404로 응답하기](spring/2026-12-07-event-not-found.md) |
 
 ## 파일 이름 예시
 
