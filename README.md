@@ -26,6 +26,7 @@ SQL, Spring Boot, 네트워크를 공부하며 이해한 내용과 문제 해결
 | 2026-12-09 | Spring Boot MockMvc 테스트 | [이벤트 조회 API의 200·404 응답 검증](spring/2026-12-09-mockmvc-event-not-found.md) |
 | 2026-12-10 | Mockito로 녹음 중복 처리 검증 | [재분석과 중복 알림 방지 테스트](spring/2026-12-10-audio-deduplication-test.md) |
 | 2026-12-14 | JPA 복합 UNIQUE 제약 | [동시 요청의 중복 저장 방지](spring/2026-12-14-jpa-unique-constraint.md) |
+| 2026-12-18 | Spring Data JPA 낙관적 락 | [@Version으로 수정 충돌 감지하기](spring/2026-12-18-jpa-optimistic-locking.md) |
 
 ## 파일 이름 예시
 
