@@ -27,6 +27,7 @@ SQL, Spring Boot, 네트워크를 공부하며 이해한 내용과 문제 해결
 | 2026-12-10 | Mockito로 녹음 중복 처리 검증 | [재분석과 중복 알림 방지 테스트](spring/2026-12-10-audio-deduplication-test.md) |
 | 2026-12-14 | JPA 복합 UNIQUE 제약 | [동시 요청의 중복 저장 방지](spring/2026-12-14-jpa-unique-constraint.md) |
 | 2026-12-18 | Spring Data JPA 낙관적 락 | [@Version으로 수정 충돌 감지하기](spring/2026-12-18-jpa-optimistic-locking.md) |
+| 2026-12-19 | Spring Data JPA 비관적 락 | [PESSIMISTIC_WRITE로 이벤트 상태 변경하기](spring/2026-12-19-jpa-pessimistic-locking.md) |
 
 ## 파일 이름 예시
 
