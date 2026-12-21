@@ -28,6 +28,7 @@ SQL, Spring Boot, 네트워크를 공부하며 이해한 내용과 문제 해결
 | 2026-12-14 | JPA 복합 UNIQUE 제약 | [동시 요청의 중복 저장 방지](spring/2026-12-14-jpa-unique-constraint.md) |
 | 2026-12-18 | Spring Data JPA 낙관적 락 | [@Version으로 수정 충돌 감지하기](spring/2026-12-18-jpa-optimistic-locking.md) |
 | 2026-12-19 | Spring Data JPA 비관적 락 | [PESSIMISTIC_WRITE로 이벤트 상태 변경하기](spring/2026-12-19-jpa-pessimistic-locking.md) |
+| 2026-12-21 | Spring 트랜잭션 이벤트 | [커밋 이후에만 완료 알림 보내기](spring/2026-12-21-transactional-event-listener.md) |
 
 ## 파일 이름 예시
 
