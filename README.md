@@ -23,6 +23,7 @@ Java 21과 Spring Boot를 공부하며 API 설계, 테스트, 데이터 처리�
 | 2026-12-18 | 낙관적 락 | [@Version은 수정 충돌을 어떻게 감지할까?](spring/2026-12-18-jpa-optimistic-locking.md) |
 | 2026-12-19 | 비관적 락 | [음성 처리와 만료 작업이 같은 이벤트를 수정하면 어떻게 될까?](spring/2026-12-19-jpa-pessimistic-locking.md) |
 | 2026-12-21 | 트랜잭션 이벤트 | [DB 커밋이 성공했을 때만 완료 알림을 보내려면?](spring/2026-12-21-transactional-event-listener.md) |
+| 2026-12-24 | 트랜잭션 이벤트 테스트 | [커밋과 롤백에 따라 알림 호출 횟수가 달라지는지 어떻게 검증할까?](spring/2026-12-24-transactional-event-test.md) |
 
 ## SQL과 네트워크
 
