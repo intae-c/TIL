@@ -25,6 +25,7 @@ Java 21과 Spring Boot를 공부하며 API 설계, 테스트, 데이터 처리�
 | 2026-12-21 | 트랜잭션 이벤트 | [DB 커밋이 성공했을 때만 완료 알림을 보내려면?](spring/2026-12-21-transactional-event-listener.md) |
 | 2026-12-24 | 트랜잭션 이벤트 테스트 | [커밋과 롤백에 따라 알림 호출 횟수가 달라지는지 어떻게 검증할까?](spring/2026-12-24-transactional-event-test.md) |
 | 2026-12-27 | 멱등성 테스트 | [같은 완료 요청을 두 번 보내도 알림은 한 번만 갈까?](spring/2026-12-27-idempotent-completion-test.md) |
+| 2026-12-28 | 동시성 테스트 | [완료 요청 두 건이 겹치면 잠금을 얻은 뒤 왜 상태를 다시 확인할까?](spring/2026-12-28-concurrent-completion-test.md) |
 
 ## SQL과 네트워크
 
