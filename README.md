@@ -28,6 +28,7 @@ Java 21과 Spring Boot를 공부하며 API 설계, 테스트, 데이터 처리�
 | 2026-12-28 | 동시성 테스트 | [완료 요청 두 건이 겹치면 잠금을 얻은 뒤 왜 상태를 다시 확인할까?](spring/2026-12-28-concurrent-completion-test.md) |
 | 2026-12-30 | 롤백과 동시성 | [먼저 온 요청이 롤백되면 누가 완료 알림을 보낼까?](spring/2026-12-30-rollback-handoff-test.md) |
 | 2026-12-31 | 트랜잭셔널 아웃박스 | [DB 커밋 직후 알림 전송이 실패하면 어떻게 다시 보낼까?](spring/2026-12-31-transactional-outbox.md) |
+| 2027-01-02 | 아웃박스 작업 선점 | [두 작업자가 같은 알림을 읽으면 누가 발송할까?](spring/2027-01-02-outbox-worker-claim.md) |
 
 ## SQL과 네트워크
 
